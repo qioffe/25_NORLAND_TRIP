@@ -5,7 +5,7 @@
         "airline": null,
         "outbound_date": "2025-11-21",
         "return_date": "2025-11-30",
-        "last_updated": "2026-12-04T01:48:02.252774",
+        "last_updated": "2026-12-05T08:50:54.044976",
         "status": "api_error: `outbound_date` cannot be in the past."
     },
     "MIA-PVG": {
@@ -14,7 +14,7 @@
         "airline": null,
         "outbound_date": "2025-11-21",
         "return_date": "2025-11-30",
-        "last_updated": "2026-12-04T01:48:02.334150",
+        "last_updated": "2026-12-05T08:50:54.171157",
         "status": "api_error: `outbound_date` cannot be in the past."
     }
 }
